@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="38px" height="38px" viewBox="0 0 38 38" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>表盘预览_开始</title>
+    <g id="表盘预览" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="表盘预览-/-开始" transform="translate(-1084.000000, -151.000000)">
+            <g id="编组-5" transform="translate(1084.000000, 151.000000)">
+                <circle id="椭圆形" fill="#353535" cx="19" cy="19" r="19"></circle>
+                <path d="M16.56,25.5 C16.44,25.62 16.2,25.62 16.08,25.62 C15.84,25.62 15.72,25.62 15.48,25.5 C15.12,25.26 15,24.9 15,24.54 L15,13.14 C15,12.78 15.24,12.42 15.48,12.18 C15.84,11.94 16.2,11.94 16.56,12.18 L26.4,17.82 C26.76,18.06 27,18.42 27,18.78 C27,19.26 26.76,19.74 26.4,19.86 L16.56,25.5 Z" id="路径" fill="#C0C1C5"></path>
+            </g>
+        </g>
+    </g>
+</svg>

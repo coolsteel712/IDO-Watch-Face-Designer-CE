@@ -1,0 +1,76 @@
+{
+  "name": "ido-watch-face-designer",
+  "version": "1.0.0",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "webpack serve --mode development --host 127.0.0.1",
+    "build": "webpack --mode production",
+    "package:win": "npm run build && electron-builder --win portable"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "babel-polyfill": "^6.26.0",
+    "cross-fetch": "^4.0.0",
+    "echarts": "^5.5.1",
+    "element-ui": "^2.15.14",
+    "es6-promise": "^4.2.8",
+    "file-saver": "^2.0.5",
+    "js-md5": "^0.8.3",
+    "jsencrypt": "^3.3.2",
+    "jszip": "^3.10.1",
+    "konva": "^9.3.18",
+    "libgif": "^0.0.3",
+    "moment": "^2.30.1",
+    "v-hotkey": "^0.1.3",
+    "vue": "2.6.14",
+    "vue-awesome-swiper": "^4.1.1",
+    "vue-cropper": "^0.6.5",
+    "vue-drag-resize": "^1.5.4",
+    "vue-i18n": "^8.28.2",
+    "vue-json-viewer": "^2.2.22",
+    "vue-router": "^3.6.5",
+    "vuex": "^3.6.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "babel-loader": "^9.2.1",
+    "copy-webpack-plugin": "^12.0.2",
+    "css-loader": "^6.11.0",
+    "html-webpack-plugin": "^5.6.3",
+    "sass": "^1.83.0",
+    "sass-loader": "^16.0.4",
+    "vue-loader": "^15.11.1",
+    "vue-template-compiler": "2.6.14",
+    "vue-style-loader": "^4.1.3",
+    "webpack": "^5.97.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.0",
+    "electron": "^42.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.ido.watchfacedesigner.local",
+    "productName": "IDO Watch Face Designer",
+    "asar": true,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron/**/*",
+      "dist/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+export default {
+  privacyPolicy: {
+    bigTitle: 'IDO Account Privacy Agreement',
+    p: "introduction",
+    content0_1: 'IDO account is an account registration, login and management service provided by IDO Technology and its affiliates (hereinafter referred to as "IDO" or "we").',
+    content0_2: 'We take your privacy very seriously. This privacy policy is the privacy statement and commitment made by IDO Technology and IDO account.',
+    content0_3: 'This Privacy Policy sets out how we collect, use, disclose, process and store the information you provide to us when you use our IDO account. Note, please refer to the privacy policy of the service for the rules of personal information collection and use of the corresponding service after you log in to the IDO account. "Personal information" under this Privacy Policy is electronically or otherwise recorded various information that, alone or in combination with other information, can identify the identity of a specific natural person or reflect the activities of a specific natural person. We will use this information strictly in accordance with this Privacy Policy.',
+    content0_4: 'In the end, we want to bring the best experience to our users. If you have any questions about the personal information processing practices described in this Privacy Policy, please contact us at zhuyx@idoosmart.com so that we can address your specific needs.',
+
+    title1: "1. What information we collect and how we use it",
+    p1_1: "(1) Circumstances where you must authorize us to collect and use your personal information. The purpose of collecting personal information is to provide you with products and/or services and to ensure that we comply with applicable relevant laws, regulations and other normative documents. You have the right to choose whether to provide this information, but in most cases, if you do not provide it, we may not be able to provide you with corresponding services or respond to your questions. These features include:",
+    content1_1_1: "1. Provide basic account functions",
+    content1_1_1_1: "(1) Register or log in",
+    content1_1_1_1_1: "When you register, you need to provide us with your mobile phone number or email address as your IDU account name. At the same time, you can also set a password for your IDO account. Your account and password will be encrypted and stored on the server. It is recommended that you take good care of your password information to prevent your IDO account from being stolen by others.",
+    content1_1_1_2: "(2) Complete account information",
+    content1_1_1_2_1: "In the process of using various services provided by IDO, you can obtain better services and experience by improving basic information such as avatar, nickname, gender, country or region, and setting security questions. It will affect the basic functions of the IDO account.",
+    content1_1_2: "2. Functions necessary to ensure the security of registration and login",
+    content1_1_2_1: "In order to improve the security of your system when you use our products and/or services, more accurately prevent phishing website fraud and protect your account security, we will also verify your identity through SMS verification and secondary verification (if necessary). For this purpose, we need to collect your SMS verification code and secondary verification code.",
+    content1_1_2_1: "In addition, we will also collect your registration/login time, device-related information (such as device IMEI/OAID (on Android Q), device model, operating system version), device sensor information (such as mobile phone angular velocity, mobile phone acceleration), Network information (such as commonly used login IP addresses) is used to determine whether the current registration and login environment is safe.",
+    p1_2: "(2) You are fully aware that in the following situations, we do not need your consent to collect and use personal information:",
+    content1_2_1: "1. Related to national security and national defense security;",
+    content1_2_2: "2. Those related to public safety, public health, and major public interests;",
+    content1_2_3: "3. Related to criminal investigation, prosecution, trial and execution of judgments;",
+    content1_2_4: "4. In order to protect the life and property of the personal information subject or other individuals, but it is difficult to obtain the consent of the individual;",
+    content1_2_5: "5. The collected personal information is disclosed to the public by the subject of the personal information;",
+    content1_2_6: "6. Your personal information collected from legally publicly disclosed information, such as legal news reports, government information disclosure and other channels;",
+    content1_2_7: "7. Necessary to conclude a contract at your request;",
+    content1_2_8: "8. Necessary for maintaining the safe and stable operation of the products and/or services provided, such as finding and disposing of failures of the products and/or services;",
+    content1_2_9: "9. Necessary for legitimate news reporting;",
+    content1_2_10: "10. When it is necessary for academic research institutions to carry out statistical or academic research based on public interests, and when providing the results of academic research or description to the outside world, the personal information contained in the results is de-identified;",
+    p1_3: "(3) Circumstances in which we obtain your personal information from a third party",
+    content1_3_1: "We may obtain your personal information from third parties where permitted by law. For example, you authorize a third-party account to bind the IDO account and log in to use IDO's services or authorize the import of your information on the third-party platform, such as avatar and nickname.",
+    p1_4: "(4) Non-personal information",
+    content1_4_1: "We may also collect other information that cannot identify a specific individual (that is, information that does not belong to personal information), such as statistical data generated when you use specific services, such as your login/logout records and interaction records when you use IDO account services , Error record. The purpose of collecting this information is to improve the services we provide to you. The type and amount of information collected depends on how you use our products and/or services. We aggregate this information. Aggregated data is considered non-personal information for the purposes of this Privacy Policy. If we use non-personal information in combination with personal information, such information will be considered personal information for the duration of the combination.",
+
+    title2: "2. Sharing your personal information with third parties",
+    p2_1: "When you log in with your IDO account on a third-party website/application, and you authorize and agree, we will transmit your nickname, avatar and other information (depending on the nature of the third-party's services and products) to the third-party. If you do not agree with the third party to obtain your personal information, please do not agree to the authorization.",
+
+    title3: "3. Retention Policy",
+    p3_1: "We retain personal information for as long as is necessary for the purposes for which the information was collected as described in this Privacy Policy, or as required by applicable laws. After completing the purpose of collection, or after we confirm your application for deletion or cancellation, or after we terminate the operation of the corresponding product or service, we will stop retaining it and delete or anonymize it. If it is for public interest, scientific, historical research or statistical purposes, we will continue to retain the relevant data in accordance with applicable law, even if further data processing is not related to the original purpose of collection.",
+
+    title4: "4. Your rights",
+    p4_1: "(1) Your rights to your personal information",
+    content4_1_1: "According to the laws and regulations of your applicable country or region, you have the right to request access, correction, and deletion of any personal information we hold about you (hereinafter referred to as the request).",
+    content4_1_2: "For more details related to the personal information in your Idoosmart account, you can apply through zhuyx@idoosmart.com.",
+    content4_1_3: "Most laws require that personal information subjects make requests to comply with specific requirements, and this Privacy Policy requires your request to meet the following circumstances:",
+    content4_1_3_1: "1.1 Provide sufficient information so that we can verify your identity and ensure that the requester is the subject of the requested information or a legally authorized person;",
+    content4_1_3_2: "1.2 Provide sufficient information so that we can verify your identity and ensure that the requester is the subject of the requested information or a legally authorized person;",
+    content4_1_3_3: "1.3 Once we have sufficient information to confirm that we can process your request, we will respond to your request within the time required by applicable data protection laws. in particular:",
+    content4_1_3_4: "1.4 Based on your requirements and applicable laws, we can provide a free record of your personal information that we have collected and processed. If you make other requests for related information, we may based on relevant applicable laws and in combination with the actual situation. charges you a reasonable fee for the administrative costs.",
+    content4_1_3_5: "1.5 If you believe that any information we hold about you is incorrect or incomplete, you may request that personal information be corrected or perfected for the purpose of use.",
+    content4_1_3_6: "1.6 According to your applicable laws and regulations, you may have the right to ask us to delete your personal data. We will evaluate your deletion request, and if the corresponding regulations are met, we will take corresponding steps including technical means to deal with it. When you or we assist you to delete the relevant information, we may not be able to delete the corresponding information from the backup system immediately because of applicable laws and security technology, we will store your personal information securely and isolate it from any further processing, Until the backup can be cleared or anonymous.",
+    content4_1_3_7: "1.7 We have the right to refuse to process insubstantial/entangled repetitive requests, requests that compromise the privacy rights of others, extremely unrealistic requests, requests for disproportionate technical work, and requests that do not need to be given according to local laws, information that has been made public, Information given under conditions of confidentiality. We may also refuse requests to delete data or access data in certain aspects that we believe may prevent us from using the data lawfully for the aforementioned anti-fraud and security purposes.",
+    p4_2: "(2) Withdrawal of consent",
+    content4_2_1: "2.1 You may withdraw your consent, including the collection, use and/or disclosure of your personal information in our possession or control, by submitting a request. For IDO account, withdrawing consent is equivalent to canceling your IDO account. You can do this by sending an email to so-and-so@idoosmart.com. We will process your request within a reasonable time after your request and will not collect, use and/or disclose your personal information thereafter in accordance with your request.",
+    content4_2_2: "2.2 Please note that there are certain legal consequences to your withdrawal of consent. Depending on the scope of information you authorize us to process, this may result in you not being able to enjoy IDO's products or services. However, your decision to withdraw your consent or authorization will not affect the previous processing of personal information based on your authorization.",
+    p4_3: "(3) Cancellation of service or account",
+    content4_3_1: "3.1 If you wish to cancel your IDOO account, you can send an email to zhuyx@idoocn.com. Since the operation of canceling your IDO account will make you unable to use IDO's products and services, please operate with caution. In order to protect the legitimate rights and interests of you or others, we will determine whether to support your cancellation request based on your use of IDO's products and services. For example, if there are pending tasks or orders, we cannot immediately support your request.",
+
+    title5: "5. Contact us",
+    p5_1: "If you have any comments or questions about this Privacy Policy, or if you have any questions about our collection, use or disclosure of your personal information, please contact us at the address below and mention the 'Privacy Policy'. We have a professional team to solve your problems in response to your request for rights related to personal information, inquiries, etc. If your question itself involves a more substantial matter, we may ask you to provide more information. If you are not satisfied with the responses you have received, you can refer your complaint to the relevant supervisory authority in your jurisdiction. If you consult us, we will provide information on the relevant complaint avenues that may be applicable based on your actual situation.",
+    p5_2: "Address: 11 / F, Building 3, Guole High-tech Industrial Park, Intersection of Dalang Huining Road and Lirong Road, Longhua New District, Shenzhen (Headquarters)",
+    p5_3: "27th Floor, Anhongji Tianyao Building, New District Avenue, Longhua District, Shenzhen (R&D center)",
+    p5_4: "Email：zhuyx@idoocn.com",
+  }
+};
+
+
+// WEBPACK FOOTER //
+// ./src/lang/privacyPolicy_en.js

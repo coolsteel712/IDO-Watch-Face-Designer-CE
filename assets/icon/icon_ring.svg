@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="30px" viewBox="0 0 30 30" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon_环形进度</title>
+    <defs>
+        <pattern id="pattern-1" width="100%" height="100%" patternUnits="objectBoundingBox">
+            <use xlink:href="#image-2"></use>
+        </pattern>
+        <image id="image-2" width="26" height="26" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAGqADAAQAAAABAAAAGgAAAABMybYKAAACb0lEQVRIDY2VO27WUBBGfwMhIgUNK8rOEFtKl2VAkYICGiRSpAUFSJzvTHys8cVGjDSaufM692HJ0zzPn0+n04sdfZnYkb5K7sM0Te/TP9Ywi1ifOdEwRx+jXaYsjOPTxLrL90DImadGX7vGAAEhoeAbwwfQ1bpvcch33ZxiyVXsCMQwB1AIGNtP9WWpIU5tDTyye6DUlggaIcJuUmXNHsR3qk0Aeoi6W4cUaRm0l7/Ph/CQNzpbekeQEOP1MbBjAAQVge4YGM3UIreBOARLblTzmxOxYHjXLFchD4wboOZrlNg4nDwxIdhdkO9BgdC461BP/ykxahjK8K7GC5Actq6OnbJgiEmKWTs4bg32RNdZ4/NGKmtPSH8BtCQFxV1BAskJJM+gN/kQrvJGb+O/jp5Hge1dmbDaFcMQgohJYX8Sc0PkL5av7QI/CsyT9F79pJ+vjkEEu7jWchXoz6XoXSzqSTZDlxqM/ZudmucjUPwgsFzhr+jH6GX0Lvo7yo1YF7d8LLLO8koMdOuHwCAUyI8oAE6DsCZO3rcUqk3qNHeQCewIYef3UQbjc2W8D8L7cP2oMPudWVdHAdKT+J6EvCB2T47hfATUIL5hP1mf99eJTNrgTgHhG+eRgXEyehBiAK0h7rwC9YA+lgZBWhsFAeP6uSKEOEqv4OrxjRyARSkc1VxSJQ4CJmhJrTB6qHsU5AfgsCOIj0tzB9HHtQHtUpAE1t8EhQwBIAw7rvvOBWn3IOQKxon6YP0RQNzTxC1xiF+cea11ZY9AAmn6F6TDBGj/CyRghIxDBHXLCanbSD+RQ/ppjGl7M8ORPQiwjTwBNjsxBkZhkn8AAAAASUVORK5CYII="></image>
+    </defs>
+    <g id="icon_环形进度" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组">
+            <rect id="矩形" fill-opacity="0" fill="#000000" x="0" y="0" width="30" height="30"></rect>
+            <path d="M15,2.75 C15.6903559,2.75 16.25,3.30964406 16.25,4 C16.25,4.69035594 15.6903559,5.25 15,5.25 C9.61522369,5.25 5.25,9.61522369 5.25,15 C5.25,20.3847763 9.61522369,24.75 15,24.75 C20.3847763,24.75 24.75,20.3847763 24.75,15 C24.75,10.7922927 22.0600268,7.09887444 18.1399887,5.76629414 C17.4863667,5.54410145 17.1366241,4.83411336 17.3588168,4.18049135 C17.5810095,3.52686934 18.2909976,3.17712678 18.9446196,3.39931947 C23.8708548,5.07394706 27.25,9.71362028 27.25,15 C27.25,21.7654882 21.7654882,27.25 15,27.25 C8.23451181,27.25 2.75,21.7654882 2.75,15 C2.75,8.23451181 8.23451181,2.75 15,2.75 Z" id="路径" fill="url(#pattern-1)" fill-rule="nonzero"></path>
+            <path d="M15,7 C10.581722,7 7,10.581722 7,15 C7,19.418278 10.581722,23 15,23 C19.418278,23 23,19.418278 23,15 C23,10.581722 19.418278,7 15,7 Z M15,9 C18.3137085,9 21,11.6862915 21,15 C21,18.3137085 18.3137085,21 15,21 C11.6862915,21 9,18.3137085 9,15 C9,11.6862915 11.6862915,9 15,9 Z" id="椭圆形" fill="#808080" fill-rule="nonzero"></path>
+        </g>
+    </g>
+</svg>

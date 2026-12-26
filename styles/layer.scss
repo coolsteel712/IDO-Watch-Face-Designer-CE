@@ -1,0 +1,173 @@
+.layer-item-box {
+  position: absolute;
+  top: 85px;
+  bottom: 0;
+  width: 100%;
+  overflow-y: scroll;
+  margin-top: 5px;
+
+  .items {
+    padding-left: 15px;
+    margin-bottom: 5px;
+  }
+
+  .layer-item {
+    margin: 0 10px 5px;
+    border-radius: 10px;
+    flex-grow: 1;
+    position: relative;
+    line-height: 40px;
+    height: auto;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+
+    .icon {
+      width: 20px;
+      display: inline-block;
+    }
+
+    .img {
+      height: 40px;
+      display: inline-block;
+    }
+
+    .title {
+      width: 120px;
+      display: inline-block;
+
+      .name {
+        max-width: 120px;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        float: left;
+      }
+
+      ::v-deep .el-input {
+        display: inline-block;
+        width: 120px;
+      }
+
+      ::v-deep .el-input__inner {
+        height: 25px;
+        line-height: 25px;
+      }
+    }
+
+    .icon-group {
+      cursor: pointer;
+      float: right;
+
+      img {
+        width: 22px;
+        height: 22px;
+        float: right;
+        margin: 8px 4px;
+      }
+
+      .el-icon-delete {
+        float: right;
+        font-size: 16px;
+        padding: 7px 3px;
+        color: #ccc;
+      }
+
+      .disabled {
+        cursor: not-allowed;
+      }
+    }
+  }
+
+  .group {
+    padding-left: 20px;
+  }
+
+  .active,
+  .selectChild {
+    background: #353535;
+    color: #fff;
+    border-radius: 5px;
+  }
+
+  .layer-menu {
+    position: fixed;
+    bottom: 0;
+    width: 120px;
+    left: 310px;
+    border-radius: 2px;
+    background: #ccc;
+    display: none;
+
+    .disableSelect {
+      cursor: not-allowed;
+    }
+
+    .layer-menu_item {
+      line-height: 25px;
+      padding: 0 10px;
+
+      &:hover {
+        background: #353535;
+        color: #fff;
+      }
+    }
+  }
+
+  ::v-deep .el-divider--horizontal {
+    margin: 0;
+    background-color: #8b8b8b;
+  }
+
+  ::v-deep .el-collapse {
+    border: none;
+  }
+
+  ::v-deep .el-collapse-item__header {
+    background: transparent;
+    color: #fff;
+    border: none;
+    height: 40px;
+    line-height: 40px;
+  }
+
+  ::v-deep .el-collapse-item__wrap {
+    border: none;
+    background: transparent;
+  }
+
+  ::v-deep .el-collapse-item__content {
+    padding: 0 10px;
+    color: #fff;
+    line-height: 30px;
+  }
+
+  ::v-deep .el-icon-arrow-right {
+    display: none;
+  }
+
+  ::v-deep .el-collapse-item__header.focusing:focus:not(:hover) {
+    color: #fff;
+  }
+
+  ::v-deep .el-tree {
+    background-color: transparent;
+
+    .el-checkbox {
+      display: none;
+    }
+
+    .el-tree-node.is-checked {
+      background-color: #000;
+    }
+  }
+
+  ::v-deep .el-tree-node__content {
+    height: 30px;
+    background-color: transparent;
+
+    &:hover {
+      background-color: transparent;
+    }
+  }
+}

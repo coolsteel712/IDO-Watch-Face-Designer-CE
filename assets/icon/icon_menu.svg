@@ -1,0 +1,8 @@
+module.exports = __webpack_public_path__ + "static/img/icon_menu.d105643.svg";
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./src/assets/icon/icon_menu.svg
+// module id = mXHI
+// module chunks = 10

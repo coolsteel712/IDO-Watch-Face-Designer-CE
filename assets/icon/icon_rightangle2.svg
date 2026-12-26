@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon_rightangle2</title>
+    <g id="控件" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编辑控件-/-线性进度-/-选类型" transform="translate(-329.000000, -592.000000)">
+            <g id="编组" transform="translate(0.000000, 538.000000)">
+                <g id="编组-2" transform="translate(329.000000, 54.000000)">
+                    <rect id="矩形" stroke="#FFFFFF" stroke-width="1.31578947" opacity="0.4" x="7.65789474" y="7.65789474" width="4.68421053" height="1" rx="0.5"></rect>
+                    <polyline id="路径" stroke="#CCCCCC" stroke-width="2" points="13 14 4.25 14 3 14 3 2 4.25 2 13 2"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

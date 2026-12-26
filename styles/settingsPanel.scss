@@ -1,0 +1,322 @@
+.setting-panel {
+  position: absolute;
+  width: 420px;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  font-size: 12px;
+  background: #242424;
+
+  .project-info {
+    background: #141414;
+
+    .project-pic {
+      float: left;
+      width: 30%;
+      margin-right: 3.33%;
+      height: 100px;
+      text-align: center;
+
+      img {
+        height: 100%;
+        width: 100%;
+        object-fit: contain;
+      }
+    }
+
+    .project-detail {
+      float: left;
+      width: 33.33%;
+      line-height: 25px;
+
+      .project-detail_index {
+        font-size: 12px;
+      }
+
+      .project-detail_value {
+        font-size: 13px;
+        color: #ccc;
+      }
+
+      .el-icon-edit {
+        cursor: pointer;
+        margin-left: 5px;
+      }
+
+      ::v-deep .el-input__inner {
+        height: 25px;
+        line-height: 25px;
+        width: 100px;
+      }
+
+      .name {
+        max-width: 80px;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        float: left;
+      }
+    }
+  }
+
+  .set-up {
+    position: absolute;
+    top: 270px;
+    width: 100%;
+    bottom: 0;
+    overflow: hidden;
+  }
+
+  .set-up-siche {
+    position: absolute;
+    top: 340px;
+  }
+
+  .setting-authorInfo {
+    color: #ccc;
+    font-size: 13px;
+    border: 1px solid #595353;
+    margin: 0 10px 10px;
+    padding: 10px;
+
+    .oneRow {
+      display: flex;
+      line-height: 20px;
+
+      span {
+        flex: 1;
+        display: inline-block;
+        margin-right: 10px;
+      }
+    }
+
+    .row {
+      line-height: 20px;
+
+      span {
+        display: inline-block;
+        margin-right: 20px;
+      }
+    }
+
+    .label {
+      color: #666;
+      font-size: 12px;
+    }
+
+    .desc {
+      color: #ccc;
+      overflow: auto;
+    }
+  }
+
+  .compileBox {
+    padding: 0 10px;
+
+    .compileBox-title {
+      color: #ccc;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .compileBox-item {
+      height: 40px;
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      color: #ccc;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 5px;
+      box-sizing: border-box;
+
+      > p {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        color: #fff;
+
+        img {
+          width: 16px;
+          height: 16px;
+          margin-left: 5px;
+        }
+      }
+    }
+
+    .blueBg {
+      background: #2db7f5;
+    }
+
+    .yellowBg {
+      background: #f90;
+    }
+
+    .greenBg {
+      background: #19be6b;
+    }
+
+    .redBg {
+      background: #ed4014;
+    }
+  }
+
+  .setting {
+    background: #242424;
+
+    .setting-title {
+      line-height: 30px;
+      color: #666;
+      padding: 0 12px;
+      border-top: 1px solid #454545;
+      border-bottom: 1px solid #454545;
+    }
+
+    .setting-config {
+      position: relative;
+      height: 100%;
+      margin-top: 1px;
+      overflow: auto;
+      color: #666;
+      padding: 10px 0;
+
+      .setting-tabs {
+        height: 32px;
+        line-height: 32px;
+        overflow: hidden;
+        color: #666;
+        margin: 0 10px;
+
+        .setting-tabs-item {
+          border-radius: 6px;
+          width: 50%;
+          float: left;
+          text-align: center;
+          cursor: pointer;
+        }
+
+        .active {
+          background: #404040;
+          color: #fff;
+        }
+      }
+
+      .setting-items {
+        position: relative;
+        padding: 0 10px;
+        margin-bottom: 12px;
+
+        .items-label {
+          width: 30px;
+          line-height: 30px;
+          text-align: center;
+          float: left;
+          font-size: 14px;
+        }
+
+        .items-value {
+          float: left;
+          width: calc(100% - 30px);
+
+          ::v-deep .el-input__inner {
+            padding: 0 25px 0 5px;
+          }
+        }
+
+        .unit {
+          position: absolute;
+          right: 10px;
+          top: 8px;
+        }
+      }
+    }
+
+    .menu-config {
+      width: 100%;
+      padding: 5px 10px;
+      position: relative;
+      height: calc(100% - 50px);
+
+      .menu-tabs {
+        height: 32px;
+        line-height: 32px;
+        border-bottom: 2px solid #404040;
+
+        .tabs-item {
+          float: left;
+          width: 50%;
+          text-align: center;
+          color: #666;
+          cursor: pointer;
+
+          .item {
+            display: inline-block;
+            width: 60px;
+          }
+
+          .actived {
+            height: 32px;
+            border-bottom: 2px solid #999;
+          }
+        }
+
+        .active {
+          color: #fff;
+          background: #242424;
+          box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.22);
+          border-radius: 3px;
+        }
+      }
+
+      .config-content {
+        position: absolute;
+        top: 45px;
+        bottom: 0;
+        overflow: auto;
+        left: 10px;
+        right: 10px;
+
+        .config-item {
+          position: relative;
+          margin-bottom: 10px;
+          clear: both;
+
+          .icon-name {
+            background: #404040;
+            border-radius: 4px;
+            color: #fff;
+            padding: 10px;
+            cursor: pointer;
+            margin-bottom: 10px;
+
+            i {
+              float: right;
+            }
+          }
+
+          .icon-box {
+            cursor: pointer;
+            width: 60px;
+            height: 60px;
+            border: 1px solid #303030;
+            text-align: center;
+            float: left;
+            margin: 12px 18px;
+            color: #fff;
+
+            img {
+              width: 100%;
+              height: 100%;
+              object-fit: contain;
+              margin-bottom: 5px;
+            }
+          }
+
+          .selected {
+            border: 1px solid #0f8aff;
+          }
+        }
+      }
+    }
+  }
+}

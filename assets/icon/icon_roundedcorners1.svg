@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon_roundedcorners1</title>
+    <g id="控件" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编辑控件-/-线性进度-/-选类型" transform="translate(-237.000000, -592.000000)" stroke="#FFFFFF">
+            <g id="编组" transform="translate(0.000000, 538.000000)">
+                <g transform="translate(237.000000, 54.000000)">
+                    <path d="M13,14 L13,14 L11.5714286,14 L8.71428571,14 C5.55837286,14 3,11.3137085 3,8 C3,4.6862915 5.55837286,2 8.71428571,2 L11.5714286,2 L11.5714286,2 L13,2" id="路径" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <rect id="矩形" stroke-width="1.31578947" opacity="0.4" x="8.65789474" y="7.65789474" width="4.68421053" height="1" rx="0.5"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
