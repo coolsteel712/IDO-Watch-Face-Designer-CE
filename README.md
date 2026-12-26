@@ -20,4 +20,13 @@ https://cn-iwf.idoocloud.com/
 
 ---
 
+## Differences
+Community Version:
+<img width="1599" height="1005" alt="Screenshot 2026-12-25 185513" src="https://github.com/user-attachments/assets/e1bbb8c5-980f-4f73-b453-3558fd2bae3d" />
+
+Official:
+<img width="1595" height="1003" alt="Screenshot 2026-12-25 185846" src="https://github.com/user-attachments/assets/3d83bb0e-dd6a-41da-9ac9-c34a0411357a" />
+
+---
+
 For research, testing, or educational purposes only.
