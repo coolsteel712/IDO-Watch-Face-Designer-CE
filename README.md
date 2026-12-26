@@ -45,4 +45,4 @@ More devices will be added in future builds.
 
 ---
 
-For research, testing, or educational purposes only.
+This version is **not** affiliated with Shenzhen DO Intelligent Technology Co., Ltd (IDO).
