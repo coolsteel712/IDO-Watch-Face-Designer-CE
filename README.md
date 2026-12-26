@@ -14,6 +14,8 @@ https://cn-iwf.idoocloud.com/
 - Personal Center
 - One-Click Send Watch Face to device (Removed due to connectivity issues; Use VeryLoad instead, but compile it to .iwf first)
 
+---
+
 ## Coming Soon
 - SiFli Smartwatch Support (Requires lots of time to work on)
 - One-Click .iwf Compilation
@@ -26,6 +28,20 @@ Community Version:
 
 Official:
 <img width="1595" height="1003" alt="Screenshot 2026-12-25 185846" src="https://github.com/user-attachments/assets/3d83bb0e-dd6a-41da-9ac9-c34a0411357a" />
+
+---
+
+# Supported Devices:
+- GT01
+- IDW13
+- IDW20
+- ID217G
+- ID206
+- ID217
+- ID207
+- GT02
+
+More devices will be added in future builds.
 
 ---
 
